@@ -1,0 +1,23 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "Black",
+  "wikidata": "Q880040",
+  "system": "Xbox",
+  "type": "recomp",
+  "original": [
+    { "region": "USA" },
+    { "region": "Europe" }
+  ],
+  "project": "Black for Android",
+  "status": "playable",
+  "targets": ["Android"],
+  "toolchain": "XboxXBE-Recomp",
+  "approach": "Static recompilation to native ARM64, Vulkan renderer",
+  "maintainers": [
+    { "name": "UnknuwProjects", "link": "https://github.com/UnknuwProjects" }
+  ],
+  "links": [
+    { "label": "Telegram", "url": "https://t.me/unknuwprojects" }
+  ],
+  "notes": "Native Android port with touch controls, gyroscope aiming and controller support. Bring your own game files from the USA or Europe Xbox release."
+}
